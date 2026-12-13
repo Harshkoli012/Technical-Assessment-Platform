@@ -1,16 +1,38 @@
-# React + Vite
+# Technical Assessment Platform
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A Java Full Stack project where teachers can manage technical questions and students can attempt assessments and check their results.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Student and teacher registration/login.
+- Teachers can add, view and delete questions.
+- Students can attempt MCQ assessments.
+- Automatic score calculation.
+- Students can view previous results.
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Backend:** Java, Spring Boot, Spring Data JPA, Hibernate
+- **Frontend:** React.js, JavaScript, HTML, CSS
+- **Database:** PostgreSQL
+- **Tools:** IntelliJ IDEA, VS Code, Postman, Git, GitHub
 
-## Expanding the Oxlint configuration
+## How to Run
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+**Backend:** Run `TechnicalAssessmentApplication.java` from IntelliJ IDEA.
+
+**Frontend:**
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Frontend: `http://localhost:5173`
+Backend: `http://localhost:8080`
+
+## Author
+
+Harshad Koli
+B.Tech – Computer Science and Engineering
